@@ -145,6 +145,9 @@
       { "name": "Depop", "url": "https://www.depop.com", "icon": "🛍️" }
     ]
   },
+  "webcams": [
+    { "title": "Live webcam: Ehrwalder Alm", "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5741&c27=1" }
+  ],
   "skiMaps": [
     { "src": "almbahn.jpg", "title": "Ehrwalder Almbahn — Zugspitz Tirol" },
     { "src": "biberwier.jpg", "title": "Lermoos–Biberwier — Grubigstein & Marienberg" }
